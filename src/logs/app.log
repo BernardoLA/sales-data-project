@@ -471,3 +471,202 @@ py4j.protocol.Py4JNetworkError: Error while sending or receiving
 2025-10-26 13:19:57,718 - INFO - Writing Output top_three to location: data/output/top_three
 2025-10-26 13:20:19,521 - INFO - Closing Application...
 2025-10-26 13:20:19,532 - INFO - Closing down clientserver connection
+2025-10-26 13:26:34,823 - INFO - Validating ./data/input/dataset_one with Pydantic.
+2025-10-26 13:26:42,949 - INFO - There were no invalid records found in ./data/input/dataset_one
+2025-10-26 13:26:43,155 - INFO - Validating ./data/input/dataset_two with Pydantic.
+2025-10-26 13:26:43,510 - INFO - There were no invalid records found in ./data/input/dataset_two
+2025-10-26 13:26:43,634 - INFO - Processing Outputs sequentially...
+2025-10-26 13:26:43,807 - INFO - Processing Output it data...
+2025-10-26 13:26:47,415 - INFO - Error while sending or receiving.
+Traceback (most recent call last):
+  File "C:\Users\be_al\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+2025-10-26 13:26:47,427 - INFO - Closing down clientserver connection
+2025-10-26 13:26:47,430 - INFO - Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\be_al\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 506, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending
+2025-10-26 13:26:51,479 - INFO - Closing down clientserver connection
+2025-10-26 13:26:51,483 - INFO - Error while receiving.
+Traceback (most recent call last):
+  File "C:\Users\be_al\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 506, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+  File "C:\Users\be_al\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 381, in signal_handler
+    self.cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 2446, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1321, in __call__
+    answer = self.gateway_client.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1053, in send_command
+    response = self.send_command(command, binary=binary)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 381, in signal_handler
+    self.cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 2446, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1321, in __call__
+    answer = self.gateway_client.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente
+2025-10-26 13:26:51,497 - INFO - Closing down clientserver connection
+2025-10-26 13:26:51,497 - ERROR - Exception while sending command.
+Traceback (most recent call last):
+  File "C:\Users\be_al\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 503, in send_command
+    self.socket.sendall(command.encode("utf-8"))
+ConnectionResetError: [WinError 10054] Foi forçado o cancelamento de uma conexão existente pelo host remoto
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 506, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 511, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+  File "C:\Users\be_al\AppData\Local\Programs\Python\Python310\lib\socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 381, in signal_handler
+    self.cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 2446, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1321, in __call__
+    answer = self.gateway_client.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1053, in send_command
+    response = self.send_command(command, binary=binary)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 381, in signal_handler
+    self.cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\pyspark\context.py", line 2446, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1321, in __call__
+    answer = self.gateway_client.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1036, in send_command
+    connection = self._get_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 284, in _get_connection
+    connection = self._create_new_connection()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 291, in _create_new_connection
+    connection.connect_to_java_server()
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 438, in connect_to_java_server
+    self.socket.connect((self.java_address, self.java_port))
+ConnectionRefusedError: [WinError 10061] Nenhuma conexão pôde ser feita porque a máquina de destino as recusou ativamente
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "C:\Users\be_al\Github\abn_amro\sales-data-project\venv\lib\site-packages\py4j\clientserver.py", line 539, in send_command
+    raise Py4JNetworkError(
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+2025-10-26 13:26:51,517 - INFO - Closing down clientserver connection
+2025-10-26 13:26:51,521 - INFO - Closing down clientserver connection
+2025-10-26 13:26:51,524 - INFO - Closing down clientserver connection
+2025-10-26 13:26:53,565 - INFO - Closing down clientserver connection
+2025-10-26 13:26:53,600 - INFO - Closing down clientserver connection
+2025-10-26 13:26:53,621 - INFO - Closing down clientserver connection
+2025-10-26 15:43:52,293 - INFO - Closing down clientserver connection
+2025-10-26 15:45:45,321 - INFO - Closing down clientserver connection
+2025-10-26 15:46:43,737 - INFO - Closing down clientserver connection
+2025-10-26 15:50:45,984 - INFO - Starting ETL Process
+2025-10-26 15:50:45,993 - INFO - Closing down clientserver connection
+2025-10-26 15:51:26,985 - INFO - Starting ETL Process with LoggingMixin
+2025-10-26 15:51:27,007 - INFO - Closing down clientserver connection
+2025-10-26 15:58:04,370 - INFO - Closing down clientserver connection

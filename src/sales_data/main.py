@@ -9,6 +9,8 @@ from sales_data.models import (
 )
 import click
 
+from sales_data.etl_core.etl_it_data import ETLItData, File
+
 
 def run_etl(
     input_path_dataset_one: str,
@@ -56,7 +58,23 @@ def sales_data(dataset_one_path: str, dataset_two_path: str):
     click.echo(
         f"Starting pipelines for datasets: \n - {dataset_one_path}\n - {dataset_two_path}"
     )
-    run_etl(dataset_one_path, dataset_two_path)
+    # NEW IMPLEMENTATION STARTS HERE
+    dataset_one_file = File(
+        name="dataset_one",
+        ingestion_path=dataset_one_path,
+        ingestion_format="csv",
+    )
+    dataset_two_file = File(
+        name="dataset_two",
+        ingestion_path=dataset_two_path,
+        ingestion_format="csv",
+    )
+
+    ETLItData(
+        sources=[dataset_one_file, dataset_two_file],
+        output_path=OUTPUT_FILE / "it_data_etl_refactored",
+    ).run_etl()
+    # run_etl(dataset_one_path, dataset_two_path)
 
 
 if __name__ == "__main__":
