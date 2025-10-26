@@ -443,3 +443,31 @@ py4j.protocol.Py4JNetworkError: Error while sending or receiving
 2025-02-25 23:52:27,921 - INFO - Writing Output top_three_per_department to location: data/output/top_three_per_department
 2025-02-25 23:52:39,216 - INFO - Closing Application...
 2025-02-25 23:52:39,230 - INFO - Closing down clientserver connection
+2025-10-26 13:05:51,789 - INFO - Validating dataset_one with Pydantic.
+2025-10-26 13:05:55,151 - INFO - Closing down clientserver connection
+2025-10-26 13:07:37,793 - INFO - Validating /data/input/dataset_one with Pydantic.
+2025-10-26 13:07:40,736 - INFO - Closing down clientserver connection
+2025-10-26 13:15:11,307 - INFO - Validating /data/input/dataset_one with Pydantic.
+2025-10-26 13:15:14,190 - INFO - Closing down clientserver connection
+2025-10-26 13:15:34,539 - INFO - Validating ./data/input/dataset_one with Pydantic.
+2025-10-26 13:15:40,727 - INFO - There were no invalid records found in ./data/input/dataset_one
+2025-10-26 13:15:40,916 - INFO - Validating ./data/input/dataset_twó with Pydantic.
+2025-10-26 13:15:41,185 - INFO - Closing down clientserver connection
+2025-10-26 13:17:21,511 - INFO - Validating ./data/input/dataset_one with Pydantic.
+2025-10-26 13:17:31,697 - INFO - There were no invalid records found in ./data/input/dataset_one
+2025-10-26 13:17:31,987 - INFO - Validating ./data/input/dataset_two with Pydantic.
+2025-10-26 13:17:32,436 - INFO - There were no invalid records found in ./data/input/dataset_two
+2025-10-26 13:17:32,567 - INFO - Processing Outputs sequentially...
+2025-10-26 13:17:32,795 - INFO - Processing Output it data...
+2025-10-26 13:17:57,832 - INFO - Successfully processed top 100 employees selling it products.
+2025-10-26 13:17:57,832 - INFO - Writing Output it_data to location: data/output/it_data
+2025-10-26 13:18:19,169 - INFO - Processing Output marketing address info...
+2025-10-26 13:18:41,812 - INFO - Sucessfully processed addresses and zip codes of employees selling marketing products.
+2025-10-26 13:18:41,813 - INFO - Writing Output marketing_address_info to location: data/output/marketing_address_info
+2025-10-26 13:19:05,209 - INFO - Processing department breakdown...
+2025-10-26 13:19:31,218 - INFO - Sucessfully processed sales and calls success rate per department.
+2025-10-26 13:19:31,218 - INFO - Writing Output department_breakdown to location: data/output/department_breakdown
+2025-10-26 13:19:57,490 - INFO - Processing top 3 employees per department...
+2025-10-26 13:19:57,718 - INFO - Writing Output top_three to location: data/output/top_three
+2025-10-26 13:20:19,521 - INFO - Closing Application...
+2025-10-26 13:20:19,532 - INFO - Closing down clientserver connection
